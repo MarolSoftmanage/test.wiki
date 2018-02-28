@@ -6,5 +6,5 @@ curlをサポートしていること。(つまり、FM16以上が条件。)
 以下手順を示す。
 
 DropBox APIページ→　
-"Dropbox API":https://www.dropbox.com/developers/documentation/http/documentation#files-download
+https://www.dropbox.com/developers/documentation/http/documentation#files-download
 
